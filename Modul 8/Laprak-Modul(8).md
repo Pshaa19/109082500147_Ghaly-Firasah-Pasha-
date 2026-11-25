@@ -583,7 +583,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%208/output/Output%20Unguided%201.png)
 
 Program di atas mengimplementasikan Abstract Data Type (ADT) Queue menggunakan representasi array berkapasitas 5 elemen dengan mekanisme Alternatif 1 (head diam, tail bergerak) yang dipisahkan ke dalam tiga file, yaitu queue1.h sebagai header, queue1.cpp sebagai body implementasi, dan main_queue1.cpp sebagai program utama. Pada mekanisme ini, posisi head selalu tetap berada di indeks 0 selama antrean tidak kosong, sehingga setiap kali operasi dequeue dijalankan, seluruh elemen di belakang head akan digeser maju satu posisi ke kiri dan nilai tail dimundurkan satu indeks. Pada fungsi main(), serangkaian operasi enqueue dan dequeue dieksekusi sesuai urutan pengujian sambil mencetak posisi indeks H - T beserta isi antrean pada setiap langkah melalui prosedur printInfo.
 
@@ -711,7 +711,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%208/output/Output%20Unguided%202.png)
 
 Program di atas mengimplementasikan ADT Queue menggunakan representasi array dengan mekanisme Alternatif 2 (head bergerak, tail bergerak) yang dipisahkan ke dalam file queue2.h, queue2.cpp, dan main_queue2.cpp. Berbeda dengan Alternatif 1, operasi dequeue cukup memajukan indeks head satu langkah ke kanan (Q.head = Q.head + 1) tanpa menggeser elemen array, dan pergeseran seluruh elemen ke awal array hanya dilakukan pada fungsi enqueue apabila tail sudah mencapai indeks maksimum (4) dalam kondisi penuh semu (Q.head > 0). Pada fungsi main(), pengujian urutan operasi yang sama memperlihatkan perubahan posisi indeks head yang ikut bergeser maju setiap kali elemen terdepan dikeluarkan dari antrean.
 
@@ -833,7 +833,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%208/output/Output%20Unguided%203.png)
 
 Program di atas mengimplementasikan ADT Queue menggunakan representasi array dengan mekanisme Alternatif 3 (head dan tail berputar / circular buffer) yang dipisahkan ke dalam file queue3.h, queue3.cpp, dan main_queue3.cpp. Pada mekanisme ini, pergerakan indeks tail saat enqueue maupun indeks head saat dequeue dihitung menggunakan operasi modulo kapasitas array (% 5) sehingga kedua penunjuk dapat berputar kembali ke indeks 0 tanpa pernah memerlukan pergeseran elemen, dengan kondisi penuh terdeteksi saat (Q.tail + 1) % 5 == Q.head. Pada fungsi main(), prosedur printInfo menelusuri antrean secara melingkar dari Q.head hingga Q.tail untuk menampilkan seluruh elemen aktif beserta perubahan posisi H - T secara akurat.
 
