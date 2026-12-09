@@ -313,8 +313,8 @@ int main() {
 ```
 ### Output Unguided 1 :
 
-##### Output 1
-![Screenshot Output Unguided 1]()
+##### Output 
+![Screenshot Output Unguided 1](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2010/output/Output%20Unguided%201.png)
 
 Program di atas mengimplementasikan Abstract Data Type (ADT) Binary Search Tree berbasis linked list yang dipisahkan ke dalam tiga file, yaitu bstree1.h sebagai header, bstree1.cpp sebagai body implementasi, dan main.cpp sebagai program utama. Saat data dimasukkan secara berurutan (1, 2, 6, 4, 5, 3, 6, 7), fungsi insertNode menempatkan nilai lebih kecil ke subpohon kiri, nilai lebih besar ke subpohon kanan, serta mengabaikan nilai duplikat (6 yang kedua) agar setiap simpul di dalam pohon tetap unik. Penelusuran In-order melalui fungsi InOrder kemudian mengunjungi subpohon kiri, root, dan subpohon kanan secara rekursif sehingga menghasilkan keluaran terurut menaik 1 - 2 - 3 - 4 - 5 - 6 - 7 -. 
 
@@ -457,8 +457,8 @@ int main() {
 ```
 ### Output Unguided 2 :
 
-##### Output 1
-![Screenshot Output Unguided 2]()
+##### Output 
+![Screenshot Output Unguided 2](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2010/output/Output%20Unguided%202.png)
 
 Program di atas memperluas ADT Binary Search Tree dari Soal 1 dengan menambahkan tiga fungsi rekursif di dalam file bstree2.h dan bstree2.cpp, yaitu hitungJumlahNode (hitungNode), hitungTotalInfo (hitungTotal), dan hitungKedalaman. Fungsi hitungJumlahNode menghitung seluruh simpul aktif yang terbentuk di dalam pohon, hitungTotalInfo menjumlahkan seluruh nilai info pada setiap simpul, sedangkan hitungKedalaman membandingkan kedalaman subpohon kiri dan kanan untuk menemukan lintasan terpanjang dari root hingga daun. Pada fungsi main(), rangkaian data yang sama diuji sehingga menampilkan hasil penelusuran In-order diikuti kedalaman sebesar 5, jumlah node sebanyak 7, dan total nilai info sebesar 28.
 
@@ -592,8 +592,8 @@ int main() {
 ```
 ### Output Unguided 3 :
 
-##### Output 1
-![Screenshot Output Unguided 3]()
+##### Output 
+![Screenshot Output Unguided 3](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2010/output/Output%20Unguided%203.png)
 
 Program di atas membangun struktur Binary Search Tree sesuai ilustrasi Gambar 10-18 melalui file bstree3.h, bstree3.cpp, dan main.cpp dengan menyisipkan data secara berurutan (6, 4, 7, 2, 5, 1, 3) sehingga 6 berperan sebagai root, 4 dan 7 sebagai anak dari 6, serta 2, 5, 1, dan 3 menempati subpohon kiri sesuai aturan BST. Fungsi PreOrder menelusuri pohon dengan urutan root, subpohon kiri, lalu subpohon kanan sehingga menghasilkan keluaran 6 - 4 - 2 - 1 - 3 - 5 - 7 -. Sementara itu, fungsi PostOrder menelusuri subpohon kiri terlebih dahulu, dilanjutkan subpohon kanan, dan berakhir pada root sehingga menghasilkan keluaran 1 - 3 - 2 - 5 - 4 - 7 - 6 -.
 
