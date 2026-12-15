@@ -1474,7 +1474,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2013/output/Output%20Unguided%201.png)
 
 Program ini mengimplementasikan struktur data Multi Linked List berbasis Doubly Linked List melalui file multilist.h, multilist.cpp, dan main.cpp, di mana setiap node pada list induk (listinduk) menyimpan sub-list anak (listanak) yang dikelola secara terpisah. Seluruh operasi dasar pada multilist.h diterapkan secara lengkap, mencakup pengecekan list kosong, alokasi dan dealokasi memori, pencarian berdasarkan nilai maupun alamat pointer, penyisipan (insertFirst, insertAfter, insertLast), penghapusan (delFirst, delLast, delAfter, delP, delAll), hingga perhitungan serta pencetakan elemen induk beserta anak-anaknya. Saat elemen induk dihapus melalui delP atau seluruh list dibersihkan dengan delAll, seluruh elemen anak yang terhubung ikut dihapus dan didealokasi terlebih dahulu untuk mencegah kebocoran memori.
 
@@ -1730,7 +1730,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2013/output/Output%20Unguided%202.png)
 
 Program ini mengimplementasikan ADT Circular Singly Linked List melalui file circularlist.h, circularlist.cpp, dan main.cpp untuk menyimpan data mahasiswa (nama, nim, jenis_kelamin, dan ipk) dengan pointer next pada node terakhir selalu menunjuk kembali ke node First. Kesebelas primitif ADT—mulai dari pembuatan list kosong, alokasi, dealokasi, penyisipan (insertFirst, insertAfter, insertLast), penghapusan (deleteFirst, deleteAfter, deleteLast), pencarian berdasarkan NIM (findElm), hingga pencetakan seluruh data (printInfo)—menangani kondisi list kosong, satu elemen, maupun banyak elemen secara melingkar. Pada main.cpp, fungsi createData digunakan untuk membentuk node mahasiswa baru dan menyisipkannya ke posisi awal, akhir, maupun setelah NIM tertentu sehingga seluruh data tampil berurutan sesuai dengan output yang diharapkan.
 
