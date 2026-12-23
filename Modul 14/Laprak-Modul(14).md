@@ -566,7 +566,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 
-![Screenshot Output Unguided 1]()
+![Screenshot Output Unguided 1](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2014/output/Output%20Unguided%201.png)
 
 Program ini mengimplementasikan ADT Undirected Graph menggunakan representasi Multi Linked List pada file graph.h, graph.cpp, dan main.cpp dengan tipe data infoGraph bertipe char serta struktur ElmNode, ElmEdge, dan Graph. Prosedur CreateGraph menginisialisasi graf kosong, InsertNode menambahkan simpul baru ke akhir daftar simpul, ConnectNode menghubungkan dua simpul secara dua arah (undirected) dengan menyisipkan edge di kedua sisi, dan PrintInfoGraph mencetak seluruh simpul beserta daftar tetangganya. Pada main.cpp, program membentuk delapan simpul (A sampai H) beserta seluruh sisi penghubungnya sesuai Gambar 14-14 dan menampilkannya dalam bentuk adjacency list. 
 
@@ -767,7 +767,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 
-![Screenshot Output Unguided 2]()
+![Screenshot Output Unguided 2](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2014/output/Output%20Unguided%202.png)
 
 Program ini memperluas ADT Undirected Graph sebelumnya dengan menambahkan prosedur PrintDFS(Graph G, adrNode N) beserta fungsi bantu ResetVisited dan DFSRecursive untuk menelusuri graf secara mendalam (Depth First Search). Sebelum penelusuran dimulai, seluruh status visited simpul direset menjadi 0, kemudian rekursi menandai setiap simpul yang dikunjungi, mencetak nilainya, dan menelusuri simpul tetangga yang belum dikunjungi hingga ujung cabang sebelum kembali (backtracking). Pengujian pada graf Gambar 14-14 mulai dari simpul A menghasilkan urutan penelusuran DFS A B D H E F C G yang sesuai dengan ilustrasi pada modul.
 
@@ -998,7 +998,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 
-![Screenshot Output Unguided 3]()
+![Screenshot Output Unguided 3](https://github.com/Pshaa19/109082500147_Ghaly-Firasah-Pasha-/blob/main/Modul%2014/output/Output%20Unguided%203.png)
 
 Program ini menambahkan prosedur PrintBFS(Graph G, adrNode N) pada ADT Undirected Graph untuk melakukan penelusuran secara melebar (Breadth First Search) dengan memanfaatkan struktur data queue. Setelah mereset seluruh status visited menjadi 0, simpul awal ditandai sudah dikunjungi dan dimasukkan ke dalam antrean, lalu setiap simpul yang dikeluarkan dari depan antrean akan mencetak nilainya dan memasukkan seluruh tetangga yang belum dikunjungi ke belakang antrean. Pengujian pada graf Gambar 14-14 mulai dari simpul A mengunjungi seluruh simpul secara bertahap per tingkat kedalaman sehingga menghasilkan urutan penelusuran BFS A B C D E F G H.
 
